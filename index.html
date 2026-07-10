@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>예장합동 송탄장로교회 - 기쁨과 행복이 넘치는 교회 공동체</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        church: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            200: '#bbf7d0',
+                            600: '#16a34a',
+                            700: '#15803d',
+                            800: '#166534',
+                            900: '#14532d',
+                            accent: '#d97706', // Warm Gold
+                            goldHover: '#b45309'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'Noto Sans KR', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- FontAwesome Icons for visual enhancements -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts (Noto Sans KR) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            scroll-behavior: smooth;
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #166534;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #14532d;
+        }
+        /* Image overlay gradients */
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(20, 83, 45, 0.85), rgba(15, 23, 42, 0.95));
+        }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800 antialiased">
+
+    <!-- Top Bar Info -->
+    <div class="bg-church-900 text-stone-200 text-xs py-2 px-4 border-b border-church-800 hidden md:block">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-4">
+                <span><i class="fa-solid fa-location-dot text-church-accent mr-1"></i> 경기도 평택시 장당동 475번지</span>
+                <span><i class="fa-solid fa-phone text-church-accent mr-1"></i> 031-665-9177</span>
+            </div>
+            <div class="flex items-center space-x-4">
+                <span class="text-stone-300 font-semibold">대한예수교장로회(합동)</span>
+                <span class="bg-church-accent text-white px-2 py-0.5 rounded text-[10px]">기쁨과 행복이 넘치는 교회</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header / Navigation -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-md transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="#" class="flex items-center space-x-3 group">
+                    <div class="w-12 h-12 bg-transparent rounded-full flex items-center justify-center overflow-hidden shadow-lg shadow-church-900/10 group-hover:scale-105 transition-transform duration-300">
+                        <!-- Updated Logo to Church Official Image -->
+                        <img src="https://i.ifh.cc/37ZXMd.jpg" alt="송탄장로교회 로고" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='https://placehold.co/100x100/166534/ffffff?text=Logo';">
+                    </div>
+                    <div>
+                        <div class="text-sm font-semibold text-church-800 tracking-wider">대한예수교장로회(합동)</div>
+                        <h1 class="text-xl font-black text-stone-900 tracking-tight flex items-baseline">
+                            송탄장로교회
+                            <span class="text-[10px] text-church-accent font-normal ml-1 hidden sm:inline">| 권혁철 목사 시무</span>
+                        </h1>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Menu -->
+                <nav class="hidden lg:flex space-x-1 xl:space-x-4">
+                    <a href="#about" class="text-stone-700 hover:text-church-700 px-3 py-2 rounded-md text-sm font-semibold transition-colors">교회소개</a>
+                    <a href="#worship" class="text-stone-700 hover:text-church-700 px-3 py-2 rounded-md text-sm font-semibold transition-colors">예배/모임</a>
+                    <a href="#sermon-section" class="text-stone-700 hover:text-church-700 px-3 py-2 rounded-md text-sm font-semibold transition-colors">말씀/찬양</a>
+                    <a href="#bulletin" class="text-stone-700 hover:text-church-700 px-3 py-2 rounded-md text-sm font-semibold transition-colors">온라인주보</a>
+                    <a href="#gallery" class="text-stone-700 hover:text-church-700 px-3 py-2 rounded-md text-sm font-semibold transition-colors">교회갤러리</a>
+                    <a href="#map-direction" class="text-stone-700 hover:text-church-700 px-3 py-2 rounded-md text-sm font-semibold transition-colors">오시는길</a>
+                </nav>
+
+                <!-- Desktop Action CTA -->
+                <div class="hidden lg:flex items-center space-x-3">
+                    <button onclick="toggleModal('modal-offering')" class="bg-church-accent hover:bg-church-goldHover text-white px-4 py-2 rounded-full text-xs font-bold shadow-md transition-all duration-300 flex items-center space-x-1 transform hover:-translate-y-0.5">
+                        <i class="fa-solid fa-heart"></i>
+                        <span>온라인 헌금</span>
+                    </button>
+                    <a href="https://www.youtube.com/@sj_church" target="_blank" class="bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded-full text-xs font-bold shadow-md transition-all duration-300 flex items-center space-x-1 transform hover:-translate-y-0.5">
+                        <i class="fa-brands fa-youtube"></i>
+                        <span>유튜브 생중계</span>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="lg:hidden flex items-center space-x-2">
+                    <button onclick="toggleModal('modal-offering')" class="bg-church-accent hover:bg-church-goldHover text-white p-2.5 rounded-full text-xs font-bold shadow-sm transition-all">
+                        <i class="fa-solid fa-heart text-sm"></i>
+                    </button>
+                    <button id="mobile-menu-btn" class="p-2 rounded-md text-stone-600 hover:text-church-800 hover:bg-stone-100 focus:outline-none focus:ring-2 focus:ring-church-600">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden border-t border-stone-200 bg-white transition-all">
+            <div class="px-2 pt-2 pb-4 space-y-1 sm:px-3 text-center">
+                <a href="#about" class="block text-stone-700 hover:text-church-700 hover:bg-stone-50 px-3 py-3 rounded-md text-base font-semibold">교회소개</a>
+                <a href="#worship" class="block text-stone-700 hover:text-church-700 hover:bg-stone-50 px-3 py-3 rounded-md text-base font-semibold">예배/모임</a>
+                <a href="#sermon-section" class="block text-stone-700 hover:text-church-700 hover:bg-stone-50 px-3 py-3 rounded-md text-base font-semibold">말씀/찬양</a>
+                <a href="#bulletin" class="block text-stone-700 hover:text-church-700 hover:bg-stone-50 px-3 py-3 rounded-md text-base font-semibold">온라인주보</a>
+                <a href="#gallery" class="block text-stone-700 hover:text-church-700 hover:bg-stone-50 px-3 py-3 rounded-md text-base font-semibold">교회갤러리</a>
+                <a href="#map-direction" class="block text-stone-700 hover:text-church-700 hover:bg-stone-50 px-3 py-3 rounded-md text-base font-semibold">오시는길</a>
+                <div class="pt-4 border-t border-stone-100 flex flex-col space-y-2 px-4">
+                    <a href="https://www.youtube.com/@sj_church" target="_blank" class="w-full bg-red-600 hover:bg-red-700 text-white py-3 rounded-xl text-sm font-bold shadow-md flex items-center justify-center space-x-2">
+                        <i class="fa-brands fa-youtube text-lg"></i>
+                        <span>유튜브 공식 채널</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Slider / Banner Section -->
+    <section class="relative bg-stone-900 text-white overflow-hidden min-h-[500px] md:min-h-[650px] flex items-center">
+        <!-- Main background image (Church themed placeholder with beautiful aesthetic) -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1438232992991-995b7058bbb3?q=80&w=2000&auto=format&fit=crop" class="w-full h-full object-cover object-center opacity-40 transform scale-105" alt="교회 예배당 배경">
+            <div class="absolute inset-0 hero-gradient"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center md:text-left">
+            <div class="max-w-3xl">
+                <span class="inline-flex items-center px-3 py-1.5 rounded-full text-xs font-bold bg-church-accent/30 text-church-accent border border-church-accent/50 mb-6 uppercase tracking-wider">
+                    송탄장로교회 창립 23주년
+                </span>
+                <h2 class="text-3xl sm:text-4xl md:text-6xl font-black tracking-tight text-white mb-6 leading-tight">
+                    기쁨과 행복이 넘치는<br class="hidden sm:inline">
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-church-accent to-green-400">교회 공동체</span>
+                </h2>
+                <p class="text-lg md:text-xl text-stone-300 font-light mb-10 leading-relaxed max-w-2xl">
+                    "너희는 먼저 그의 나라와 그의 의를 구하라 그리하면 이 모든 것을 너희에게 더하시리라"<br class="hidden md:inline">
+                    <span class="text-sm font-semibold text-church-accent block mt-2">— 마태복음 6장 33절 말씀 —</span>
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4">
+                    <a href="#about" class="w-full sm:w-auto text-center bg-church-700 hover:bg-church-800 text-white font-bold px-8 py-4 rounded-xl transition-all duration-300 shadow-lg hover:shadow-church-800/30">
+                        교회 처음이신가요?
+                    </a>
+                    <a href="#sermon-section" class="w-full sm:w-auto text-center bg-white/10 hover:bg-white/20 text-white font-bold px-8 py-4 rounded-xl border border-white/20 backdrop-blur-sm transition-all duration-300">
+                        최신 말씀 보기
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quick Info Floating Bar -->
+        <div class="absolute bottom-0 inset-x-0 bg-stone-900/90 backdrop-blur-md border-t border-stone-800 hidden lg:block z-10">
+            <div class="max-w-7xl mx-auto px-8 py-4 grid grid-cols-4 gap-6">
+                <div class="flex items-center space-x-3 text-stone-300 border-r border-stone-800">
+                    <div class="w-10 h-10 bg-church-800 rounded-lg flex items-center justify-center text-church-accent">
+                        <i class="fa-solid fa-clock text-lg"></i>
+                    </div>
+                    <div>
+                        <div class="text-xs text-stone-400">주일 예배 1부</div>
+                        <div class="text-sm font-bold text-white">오전 09:00 - 대예배실</div>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-3 text-stone-300 border-r border-stone-800">
+                    <div class="w-10 h-10 bg-church-800 rounded-lg flex items-center justify-center text-church-accent">
+                        <i class="fa-solid fa-clock text-lg"></i>
+                    </div>
+                    <div>
+                        <div class="text-xs text-stone-400">주일 예배 2부</div>
+                        <div class="text-sm font-bold text-white">오전 11:00 - 대예배실</div>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-3 text-stone-300 border-r border-stone-800">
+                    <div class="w-10 h-10 bg-church-800 rounded-lg flex items-center justify-center text-church-accent">
+                        <i class="fa-solid fa-clock text-lg"></i>
+                    </div>
+                    <div>
+                        <div class="text-xs text-stone-400">오후 찬양예배</div>
+                        <div class="text-sm font-bold text-white">오후 02:00 - 대예배실</div>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-3 text-stone-300">
+                    <div class="w-10 h-10 bg-church-800 rounded-lg flex items-center justify-center text-church-accent">
+                        <i class="fa-solid fa-phone text-lg"></i>
+                    </div>
+                    <div>
+                        <div class="text-xs text-stone-400">전화 문의</div>
+                        <div class="text-sm font-bold text-white">031-665-9177</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Access Icons (Mobile Friendly Grid) -->
+    <section class="bg-white py-8 shadow-sm lg:hidden relative z-20">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-3 gap-2">
+            <a href="#worship" class="flex flex-col items-center justify-center p-4 bg-stone-50 rounded-2xl text-center hover:bg-church-50 group transition-all">
+                <div class="w-12 h-12 bg-church-100 rounded-full flex items-center justify-center text-church-700 group-hover:scale-110 transition-transform mb-2">
+                    <i class="fa-solid fa-calendar-days text-lg"></i>
+                </div>
+                <span class="text-xs font-bold text-stone-700">예배시간</span>
+            </a>
+            <a href="#bulletin" class="flex flex-col items-center justify-center p-4 bg-stone-50 rounded-2xl text-center hover:bg-church-50 group transition-all">
+                <div class="w-12 h-12 bg-church-100 rounded-full flex items-center justify-center text-church-700 group-hover:scale-110 transition-transform mb-2">
+                    <i class="fa-solid fa-book-open text-lg"></i>
+                </div>
+                <span class="text-xs font-bold text-stone-700">온라인주보</span>
+            </a>
+            <button onclick="toggleModal('modal-offering')" class="flex flex-col items-center justify-center p-4 bg-stone-50 rounded-2xl text-center hover:bg-church-50 group transition-all">
+                <div class="w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center text-church-accent group-hover:scale-110 transition-transform mb-2">
+                    <i class="fa-solid fa-heart text-lg"></i>
+                </div>
+                <span class="text-xs font-bold text-stone-700">헌금안내</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Pastor Welcome & Church Values Section -->
+    <section id="about" class="py-20 md:py-28 bg-stone-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Pastor Photo & Quote -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative z-10 rounded-2xl overflow-hidden shadow-2xl border-4 border-white bg-white">
+                        <!-- Updated Pastor Photo with the new image -->
+                        <img src="https://i.ifh.cc/Rz7WFW.jpg" class="w-full h-[450px] object-cover object-top" alt="송탄장로교회 권혁철 담임목사" onerror="this.onerror=null; this.src='https://placehold.co/450x600/166534/ffffff?text=권혁철+목사';">
+                        <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-stone-900 via-stone-900/60 to-transparent p-6 text-white">
+                            <h3 class="text-2xl font-bold">권혁철 담임목사</h3>
+                            <p class="text-stone-300 text-sm mt-1">예장합동 송탄장로교회 개척 및 시무</p>
+                        </div>
+                    </div>
+                    <!-- Aesthetic decoration -->
+                    <div class="absolute -top-6 -left-6 w-32 h-32 bg-church-100 rounded-full mix-blend-multiply filter blur-xl opacity-70 z-0"></div>
+                    <div class="absolute -bottom-6 -right-6 w-44 h-44 bg-amber-100 rounded-full mix-blend-multiply filter blur-xl opacity-70 z-0"></div>
+                </div>
+
+                <!-- Pastor Welcome Message -->
+                <div class="lg:col-span-7 space-y-6">
+                    <span class="text-church-700 font-bold uppercase tracking-wider text-sm block">담임목사 환영사</span>
+                    <h2 class="text-3xl md:text-4xl font-extrabold text-stone-900 tracking-tight leading-tight">
+                        "삶과 행동으로 전도하며 기쁨을 나누는 은혜의 교회에 오신 여러분을 환영합니다."
+                    </h2>
+                    <div class="text-stone-600 leading-relaxed space-y-4 text-base md:text-lg font-light">
+                        <p>
+                            송탄장로교회는 2003년 3월 30일, 이 땅에 하나님의 살아있는 교회를 세우기 위해 첫 예배를 드린 이후, 하나님의 풍성한 은혜 속에 든든히 서 왔습니다.
+                        </p>
+                        <p>
+                            우리는 삶으로 복음을 살아내고, 삶이 전도가 되는 자립의 기쁨을 누리는 공동체입니다. 영적으로 소외되고 복음이 절실한 이웃들에게 하나님의 사랑을 진실되게 실천하는 참된 통로가 되기를 간절히 소망하고 있습니다.
+                        </p>
+                        <p>
+                            우리 교회의 문은 여러분 모두를 향해 활짝 열려있습니다. 기쁨과 평화가 넘치는 이곳에서 하나님의 품을 느끼며 참된 위로를 얻으시길 기원합니다.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-stone-200 flex items-center justify-between">
+                        <div>
+                            <span class="text-stone-500 text-xs block">송탄장로교회 담임목사</span>
+                            <span class="text-xl font-bold text-stone-900">권 혁 철 목사 올림</span>
+                        </div>
+                        <div class="w-24 h-12 bg-stone-100/50 rounded flex items-center justify-center border border-dashed border-stone-200">
+                            <span class="text-xs text-stone-400 italic">권혁철</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Core Pillars of the Church -->
+            <div class="mt-24">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="text-church-700 font-bold text-sm uppercase tracking-widest">교회의 지향점</span>
+                    <h3 class="text-3xl font-extrabold text-stone-900 mt-2">송탄장로교회 4대 핵심 가치</h3>
+                    <p class="text-stone-500 mt-3 text-sm">예배, 교제, 봉사, 선교를 바탕으로 참된 그리스도인의 가치를 실현합니다.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                    <!-- Pillar 1 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-md border border-stone-100 hover:shadow-xl transition-all duration-300 group hover:-translate-y-1">
+                        <div class="w-14 h-14 bg-church-50 rounded-2xl flex items-center justify-center text-church-700 mb-6 group-hover:bg-church-700 group-hover:text-white transition-all">
+                            <i class="fa-solid fa-hands-praying text-2xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-stone-900 mb-3">영과 진리의 예배</h4>
+                        <p class="text-stone-500 text-sm leading-relaxed">
+                            매 예배 시간마다 성령님이 가득 임하는 뜨겁고 순수한 감격이 있는 예배를 드립니다.
+                        </p>
+                    </div>
+                    <!-- Pillar 2 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-md border border-stone-100 hover:shadow-xl transition-all duration-300 group hover:-translate-y-1">
+                        <div class="w-14 h-14 bg-church-50 rounded-2xl flex items-center justify-center text-church-700 mb-6 group-hover:bg-church-700 group-hover:text-white transition-all">
+                            <i class="fa-solid fa-users-viewfinder text-2xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-stone-900 mb-3">사랑의 신앙 교제</h4>
+                        <p class="text-stone-500 text-sm leading-relaxed">
+                            소외됨 없이 누구나 기쁨을 나누고, 아픔을 위로하며 함께 사랑 안에서 자라납니다.
+                        </p>
+                    </div>
+                    <!-- Pillar 3 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-md border border-stone-100 hover:shadow-xl transition-all duration-300 group hover:-translate-y-1">
+                        <div class="w-14 h-14 bg-church-50 rounded-2xl flex items-center justify-center text-church-700 mb-6 group-hover:bg-church-700 group-hover:text-white transition-all">
+                            <i class="fa-solid fa-hand-holding-heart text-2xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-stone-900 mb-3">이웃사랑 나눔봉사</h4>
+                        <p class="text-stone-500 text-sm leading-relaxed">
+                            지역사회의 소외된 가정과 청소년, 이웃들을 향해 문을 활짝 열고 도움의 손길을 펼칩니다.
+                        </p>
+                    </div>
+                    <!-- Pillar 4 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-md border border-stone-100 hover:shadow-xl transition-all duration-300 group hover:-translate-y-1">
+                        <div class="w-14 h-14 bg-church-50 rounded-2xl flex items-center justify-center text-church-700 mb-6 group-hover:bg-church-700 group-hover:text-white transition-all">
+                            <i class="fa-solid fa-earth-asia text-2xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-stone-900 mb-3">삶을 통한 선교와 개척</h4>
+                        <p class="text-stone-500 text-sm leading-relaxed">
+                            자신의 삶 속에서 하나님의 영광을 비추며 복음의 가치를 세상 끝까지 힘차게 외칩니다.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sermon Media Center -->
+    <section id="sermon-section" class="py-20 md:py-28 bg-stone-900 text-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+                <div>
+                    <span class="text-church-accent font-bold uppercase tracking-widest text-sm block">온라인 말씀 센터</span>
+                    <h2 class="text-3xl md:text-4xl font-extrabold text-white mt-2">주일 강단 메세지</h2>
+                    <p class="text-stone-400 mt-2 text-sm">생명력 넘치는 주님의 말씀을 언제든지 다시 시청하고 묵상하십시오.</p>
+                </div>
+                <!-- Interactive Tab Filter -->
+                <div class="flex space-x-2 mt-6 md:mt-0">
+                    <button onclick="filterSermons('all')" id="tab-sermon-all" class="sermon-tab-btn active px-4 py-2 text-xs font-bold rounded-full bg-church-700 text-white transition-all">전체</button>
+                    <button onclick="filterSermons('sunday')" id="tab-sermon-sunday" class="sermon-tab-btn px-4 py-2 text-xs font-bold rounded-full bg-stone-800 text-stone-400 hover:text-white transition-all">주일대예배</button>
+                    <button onclick="filterSermons('special')" id="tab-sermon-special" class="sermon-tab-btn px-4 py-2 text-xs font-bold rounded-full bg-stone-800 text-stone-400 hover:text-white transition-all">찬양예배</button>
+                </div>
+            </div>
+
+            <!-- Sermon Display Grid (Left Main Player / Right List) -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                <!-- Main Sermon Player -->
+                <div class="lg:col-span-7 bg-stone-800 rounded-2xl overflow-hidden border border-stone-700 shadow-2xl">
+                    <!-- Standard Embedded Player Placeholder Container (No iframe at start for maximal safety) -->
+                    <div id="video-player-container" onclick="loadAndPlayVideo()" class="relative aspect-video bg-stone-950 overflow-hidden cursor-pointer group">
+                        <!-- High Quality Thumbnail Image -->
+                        <img id="sermon-thumbnail" src="https://img.youtube.com/vi/Uq0l80GrFxk/maxresdefault.jpg" onerror="this.onerror=null; this.src='https://img.youtube.com/vi/Uq0l80GrFxk/hqdefault.jpg';" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-80" alt="주일설교 섬네일">
+                        
+                        <!-- Dark overlay with modern Pulsing Play Button -->
+                        <div class="absolute inset-0 bg-black/30 group-hover:bg-black/50 transition-all flex items-center justify-center">
+                            <div class="relative w-20 h-20 bg-red-600 rounded-full flex items-center justify-center shadow-2xl transition-all duration-300 transform group-hover:scale-110 group-hover:bg-red-700">
+                                <i class="fa-solid fa-play text-white text-3xl ml-1.5 animate-pulse"></i>
+                                <!-- Ring wave effect -->
+                                <div class="absolute inset-0 rounded-full border-4 border-white/30 animate-ping"></div>
+                            </div>
+                        </div>
+                        
+                        <!-- Click guidance label -->
+                        <div class="absolute bottom-4 right-4 bg-black/75 backdrop-blur-sm text-white text-xs px-3.5 py-1.5 rounded-full font-bold border border-white/10">
+                            <i class="fa-brands fa-youtube text-red-500 mr-1"></i> 말씀 시청하기 (클릭)
+                        </div>
+                    </div>
+
+                    <!-- Sermon Info Details & Direct Watch Fail-safes -->
+                    <div class="p-6">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-stone-700 pb-4 mb-4">
+                            <div>
+                                <div class="flex items-center space-x-2 text-church-accent text-xs font-semibold mb-2">
+                                    <span id="main-player-category" class="bg-church-900 border border-church-800 px-2.5 py-0.5 rounded-full">주일 대예배 2부</span>
+                                    <span id="main-player-date">2026.07.05</span>
+                                </div>
+                                <h3 id="main-player-title" class="text-xl md:text-2xl font-bold text-white">선재적 감사로 열리는 미래</h3>
+                                <p id="main-player-scripture" class="text-stone-400 text-sm font-semibold mt-1"><i class="fa-solid fa-bible text-church-accent mr-1"></i> 출애굽기 23:14-17</p>
+                            </div>
+                            
+                            <!-- Safe Link to Open in Youtube directly when embedded player has policy/sandbox blocks -->
+                            <div class="flex-shrink-0">
+                                <a id="direct-youtube-link" href="https://youtu.be/Uq0l80GrFxk" target="_blank" class="inline-flex items-center space-x-2 bg-red-600 hover:bg-red-700 text-white px-4 py-2.5 rounded-xl text-xs font-bold transition-all shadow-md">
+                                    <i class="fa-brands fa-youtube text-sm"></i>
+                                    <span>유튜브 앱에서 직접 재생</span>
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <!-- Dynamic scripture expandable summary tab -->
+                        <div class="bg-stone-950/80 rounded-xl p-4 border border-stone-800">
+                            <span class="text-xs font-bold text-stone-400 block mb-2"><i class="fa-solid fa-file-lines mr-1"></i> 말씀 요약 및 묵상</span>
+                            <p id="main-player-summary" class="text-stone-300 text-xs leading-relaxed max-h-[120px] overflow-y-auto pr-2">
+                                맥추감사절을 맞아 하나님께서 명령하신 감사의 신앙 절기를 상고합니다. 원망과 염려를 내려놓고 먼저 드리는 선재적 감사를 통해, 닫혀 있는 우리의 앞길과 미래를 주님의 축복 속에 활짝 열어 나가는 참된 예배자 성도님들이 되시기를 축원합니다.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sermon Video List -->
+                <div class="lg:col-span-5 flex flex-col h-[580px]">
+                    <div class="bg-stone-800 p-4 rounded-t-2xl border-t border-x border-stone-700 flex justify-between items-center">
+                        <span class="text-xs font-bold text-stone-300">최근 말씀 목록 <span class="text-church-accent" id="list-count-badge">(4)</span></span>
+                        <a href="https://www.youtube.com/@sj_church" target="_blank" class="text-stone-400 hover:text-white text-xs transition-colors">
+                            유튜브에서 더 보기 <i class="fa-solid fa-chevron-right text-[10px] ml-0.5"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Interactive List Containers -->
+                    <div class="flex-1 bg-stone-800/50 rounded-b-2xl border-b border-x border-stone-700 overflow-y-auto p-4 space-y-3" id="sermon-list-container">
+                        
+                        <!-- Item 1 (Active Real Video) -->
+                        <div onclick="selectSermon(0)" class="sermon-item-card active cursor-pointer p-3 bg-church-900/40 hover:bg-church-900/60 rounded-xl border border-church-700/50 transition-all flex space-x-3" data-category="sunday">
+                            <div class="w-24 h-16 bg-stone-900 rounded-lg overflow-hidden flex-shrink-0 relative">
+                                <img src="https://img.youtube.com/vi/Uq0l80GrFxk/hqdefault.jpg" class="w-full h-full object-cover" alt="썸네일">
+                                <span class="absolute bottom-1 right-1 bg-black/60 px-1 py-0.5 text-[8px] text-stone-300 rounded">25:40</span>
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <span class="text-[10px] text-church-accent font-bold block mb-0.5">주일대예배 • 2026.07.05</span>
+                                <h4 class="text-sm font-bold text-white truncate">선재적 감사로 열리는 미래</h4>
+                                <p class="text-stone-400 text-xs truncate mt-0.5">출애굽기 23:14-17</p>
+                            </div>
+                        </div>
+
+                        <!-- Item 2 -->
+                        <div onclick="selectSermon(1)" class="sermon-item-card cursor-pointer p-3 bg-stone-800/40 hover:bg-stone-800/80 rounded-xl border border-stone-700/50 transition-all flex space-x-3" data-category="sunday">
+                            <div class="w-24 h-16 bg-stone-900 rounded-lg overflow-hidden flex-shrink-0 relative">
+                                <img src="https://img.youtube.com/vi/A6lLzMu_c5k/hqdefault.jpg" class="w-full h-full object-cover" alt="썸네일">
+                                <span class="absolute bottom-1 right-1 bg-black/60 px-1 py-0.5 text-[8px] text-stone-300 rounded">18:00</span>
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <span class="text-[10px] text-stone-400 font-bold block mb-0.5">주일대예배 • 2026.06.28</span>
+                                <h4 class="text-sm font-bold text-stone-200 truncate">주님의 성전이 된 사람들</h4>
+                                <p class="text-stone-400 text-xs truncate mt-0.5">요한복음 14:23-24</p>
+                            </div>
+                        </div>
+
+                        <!-- Item 3 -->
+                        <div onclick="selectSermon(2)" class="sermon-item-card cursor-pointer p-3 bg-stone-800/40 hover:bg-stone-800/80 rounded-xl border border-stone-700/50 transition-all flex space-x-3" data-category="sunday">
+                            <div class="w-24 h-16 bg-stone-900 rounded-lg overflow-hidden flex-shrink-0 relative">
+                                <img src="https://img.youtube.com/vi/YzrtHuOjfzA/hqdefault.jpg" class="w-full h-full object-cover" alt="썸네일">
+                                <span class="absolute bottom-1 right-1 bg-black/60 px-1 py-0.5 text-[8px] text-stone-300 rounded">23:57</span>
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <span class="text-[10px] text-stone-400 font-bold block mb-0.5">주일대예배 • 2026.06.21</span>
+                                <h4 class="text-sm font-bold text-stone-200 truncate">삭개오의 엄청난 회심</h4>
+                                <p class="text-stone-400 text-xs truncate mt-0.5">요한복음 14:23-24</p>
+                            </div>
+                        </div>
+
+                        <!-- Item 4 -->
+                        <div onclick="selectSermon(3)" class="sermon-item-card cursor-pointer p-3 bg-stone-800/40 hover:bg-stone-800/80 rounded-xl border border-stone-700/50 transition-all flex space-x-3" data-category="special">
+                            <div class="w-24 h-16 bg-stone-900 rounded-lg overflow-hidden flex-shrink-0 relative">
+                                <img src="https://img.youtube.com/vi/CeZQzMN5KOg/hqdefault.jpg" class="w-full h-full object-cover" alt="썸네일">
+                                <span class="absolute bottom-1 right-1 bg-black/60 px-1 py-0.5 text-[8px] text-stone-300 rounded">24:37</span>
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <span class="text-[10px] text-church-accent font-bold block mb-0.5">오후찬양예배 • 2026.05.17</span>
+                                <h4 class="text-sm font-bold text-stone-200 truncate">강력한 성령의 열매</h4>
+                                <p class="text-stone-400 text-xs truncate mt-0.5">갈라디아서 5:22-23</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Worship Times Table Section -->
+    <section id="worship" class="py-20 md:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-church-700 font-bold text-sm uppercase tracking-widest">Worship Hours</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-stone-900 mt-2">예배 및 모임 안내</h2>
+                <p class="text-stone-500 mt-3 text-sm">예배 시간을 기도로 미리 준비하여 더욱 은혜로운 예배가 되기를 바랍니다.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+                <!-- Sunday Worship Card -->
+                <div class="bg-stone-50 p-6 md:p-8 rounded-2xl border border-stone-100 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center space-x-3 mb-6">
+                            <div class="w-10 h-10 bg-church-700 rounded-lg flex items-center justify-center text-white">
+                                <i class="fa-solid fa-sun text-lg"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-stone-900">주일 예배</h3>
+                        </div>
+
+                        <div class="space-y-4">
+                            <div class="flex justify-between items-center pb-3 border-b border-stone-200">
+                                <span class="text-stone-600 font-medium text-sm">주일대예배 (1부)</span>
+                                <span class="font-bold text-stone-900 text-sm">오전 09:00</span>
+                            </div>
+                            <div class="flex justify-between items-center pb-3 border-b border-stone-200">
+                                <span class="text-stone-600 font-medium text-sm">주일대예배 (2부)</span>
+                                <span class="font-bold text-stone-900 text-sm">오전 11:00</span>
+                            </div>
+                            <div class="flex justify-between items-center pb-3 border-b border-stone-200">
+                                <span class="text-stone-600 font-medium text-sm">오후 찬양예배</span>
+                                <span class="font-bold text-stone-900 text-sm">오후 02:00</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-stone-600 font-medium text-sm">교회학교 (영·유치·초등)</span>
+                                <span class="font-bold text-stone-900 text-sm">오전 11:00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Weekday Gathering Card -->
+                <div class="bg-stone-50 p-6 md:p-8 rounded-2xl border border-stone-100 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center space-x-3 mb-6">
+                            <div class="w-10 h-10 bg-stone-800 rounded-lg flex items-center justify-center text-white">
+                                <i class="fa-solid fa-moon text-lg"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-stone-900">주간 모임</h3>
+                        </div>
+
+                        <div class="space-y-4">
+                            <div class="flex justify-between items-center pb-3 border-b border-stone-200">
+                                <span class="text-stone-600 font-medium text-sm">수요 예배</span>
+                                <span class="font-bold text-stone-900 text-sm">오후 07:30</span>
+                            </div>
+                            <div class="flex justify-between items-center pb-3 border-b border-stone-200">
+                                <span class="text-stone-600 font-medium text-sm">금요 기도회</span>
+                                <span class="font-bold text-stone-900 text-sm">오후 08:30</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-stone-600 font-medium text-sm">매일 새벽기도회 (월~금)</span>
+                                <span class="font-bold text-stone-900 text-sm">오전 05:00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Location Info Card -->
+                <div class="bg-stone-50 p-6 md:p-8 rounded-2xl border border-stone-100 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center space-x-3 mb-6">
+                            <div class="w-10 h-10 bg-church-accent rounded-lg flex items-center justify-center text-white">
+                                <i class="fa-solid fa-map-pinned text-lg"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-stone-900">교회 위치 안내</h3>
+                        </div>
+
+                        <div class="space-y-4">
+                            <div class="flex items-start space-x-3.5 pb-3 border-b border-stone-200">
+                                <div class="w-8 h-8 bg-church-700/10 rounded-lg flex items-center justify-center text-church-700 flex-shrink-0">
+                                    <i class="fa-solid fa-map-location-dot text-sm"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-stone-900 text-xs">교회 주소</h4>
+                                    <p class="text-stone-500 text-[11px] mt-0.5">경기도 평택시 장당동 475번지</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start space-x-3.5 pb-3 border-b border-stone-200">
+                                <div class="w-8 h-8 bg-church-accent/10 rounded-lg flex items-center justify-center text-church-accent flex-shrink-0">
+                                    <i class="fa-solid fa-bus text-sm"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-stone-900 text-xs">대중교통 (시내버스)</h4>
+                                    <p class="text-stone-500 text-[11px] mt-0.5">장당초등학교 또는 한양아파트입구 하차</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start space-x-3.5">
+                                <div class="w-8 h-8 bg-stone-800/10 rounded-lg flex items-center justify-center text-stone-700 flex-shrink-0">
+                                    <i class="fa-solid fa-car text-sm"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-stone-900 text-xs">자가용 및 주차 안내</h4>
+                                    <p class="text-stone-500 text-[11px] mt-0.5">단지 내 주차구역 및 인근 무료 공용 주차 공간 이용 가능</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Global Image Lightbox Structure -->
+    <div id="gallery-lightbox" class="fixed inset-0 bg-black/90 backdrop-blur-md flex items-center justify-center z-50 hidden p-4">
+        <button onclick="closeLightbox()" class="absolute top-6 right-6 text-stone-300 hover:text-white transition-colors z-50">
+            <i class="fa-solid fa-xmark text-3xl"></i>
+        </button>
+        <div class="max-w-4xl w-full flex flex-col items-center">
+            <img id="lightbox-img" src="" class="max-h-[80vh] max-w-full rounded-xl object-contain shadow-2xl" alt="확대 사진">
+            <p id="lightbox-desc" class="text-stone-300 font-bold mt-4 text-center text-sm md:text-base"></p>
+        </div>
+    </div>
+
+    <!-- Global Footer -->
+    <footer class="bg-stone-950 text-stone-400 py-16 px-4 border-t border-stone-900">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-12 mb-12">
+            <!-- Brand Column -->
+            <div class="md:col-span-5 space-y-4">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-transparent rounded-full flex items-center justify-center overflow-hidden">
+                        <!-- Updated Footer Logo to Church Official Image -->
+                        <img src="https://i.ifh.cc/37ZXMd.jpg" alt="송탄장로교회 로고" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='https://placehold.co/100x100/166534/ffffff?text=Logo';">
+                    </div>
+                    <div>
+                        <span class="text-[10px] text-stone-500 block">대한예수교장로회(합동)</span>
+                        <h4 class="text-lg font-black text-white">송탄장로교회</h4>
+                    </div>
+                </div>
+                <p class="text-xs text-stone-500 leading-relaxed">
+                    우리는 삶으로 복음을 외치며, 주 예수 그리스도의 참된 제자로서 이 세상을 주님의 기쁨과 사랑으로 풍요롭게 변화시키는 행복한 제자들의 전당입니다.
+                </p>
+                <div class="flex space-x-3.5 text-stone-400 text-lg">
+                    <a href="https://www.youtube.com/@sj_church" target="_blank" class="hover:text-red-600 transition-colors"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" class="hover:text-green-500 transition-colors"><i class="fa-brands fa-line"></i></a>
+                    <a href="tel:0316659177" class="hover:text-church-accent transition-colors"><i class="fa-solid fa-phone"></i></a>
+                </div>
+            </div>
+
+            <!-- Page Quicklinks -->
+            <div class="md:col-span-3 space-y-3">
+                <h5 class="text-sm font-bold text-white uppercase tracking-wider">교회 맵</h5>
+                <ul class="space-y-1.5 text-xs text-stone-500">
+                    <li><a href="#about" class="hover:text-stone-300 transition-colors">교회 비전 및 가치</a></li>
+                    <li><a href="#worship" class="hover:text-stone-300 transition-colors">예배 및 기도회 일정</a></li>
+                    <li><a href="#sermon-section" class="hover:text-stone-300 transition-colors">주일 실황 말씀 녹화</a></li>
+                    <li><a href="#bulletin" class="hover:text-stone-300 transition-colors">매주 발행되는 주보</a></li>
+                    <li><a href="#map-direction" class="hover:text-stone-300 transition-colors">찾아오시는 약도</a></li>
+                </ul>
+            </div>
+
+            <!-- Service Summary Info -->
+            <div class="md:col-span-4 space-y-3">
+                <h5 class="text-sm font-bold text-white uppercase tracking-wider">송탄장로교회 정보</h5>
+                <ul class="space-y-1.5 text-xs text-stone-500">
+                    <li><strong>담임목사:</strong> 권혁철 목사 시무</li>
+                    <li><strong>교회창립:</strong> 2003년 3월 30일</li>
+                    <li><strong>소속교단:</strong> 대한예수교장로회 합동 남수원노회</li>
+                    <li><strong>주소:</strong> 경기도 평택시 장당동 475번지</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto pt-8 border-t border-stone-900 text-center text-xs text-stone-600">
+            <p>Copyright © 2026 송탄장로교회(대한예수교장로회 합동). All Rights Reserved.</p>
+            <p class="mt-1">Designed for Web with modern UI standards.</p>
+        </div>
+    </footer>
+
+    <!-- Javascript Program Logic -->
+    <script>
+        // Global variables & state
+        let activeModalId = null;
+        let currentVideoId = "Uq0l80GrFxk"; // Tracks currently active sermon video id
+
+        // Sermon data sets (Synchronized with actual YouTube Video IDs)
+        const sermonsList = [
+            {
+                title: "선재적 감사로 열리는 미래",
+                category: "주일 대예배 2부",
+                date: "2026.07.05",
+                scripture: "출애굽기 23:14-17",
+                summary: "맥추감사절을 맞아 하나님께서 명령하신 감사의 신앙 절기를 상고합니다. 원망과 염려를 내려놓고 먼저 드리는 선재적 감사를 통해, 닫혀 있는 우리의 앞길과 미래를 주님의 축복 속에 활짝 열어 나가는 참된 예배자 성도님들이 되시기를 축원합니다.",
+                thumbnail: "https://img.youtube.com/vi/Uq0l80GrFxk/hqdefault.jpg",
+                videoId: "Uq0l80GrFxk",
+                duration: "25:40"
+            },
+            {
+                title: "주님의 성전이 된 사람들",
+                category: "주일 대예배 2부",
+                date: "2026.06.28",
+                scripture: "요한복음 14:23-24",
+                summary: "예수께서 대답하여 이르시되 사람이 나를 사랑하면 내 말을 지키리니 내 아버지께서 그를 사랑하실 것이요 우리가 그에게 가서 거처를 그와 함께 하리라. 주님의 은혜를 입고 거룩한 영의 성전이 된 우리는 세상 속에서 말씀의 참된 가치를 지키는 그리스도인으로 살아가야 합니다.",
+                thumbnail: "https://img.youtube.com/vi/A6lLzMu_c5k/hqdefault.jpg",
+                videoId: "A6lLzMu_c5k",
+                duration: "18:00"
+            },
+            {
+                title: "삭개오의 엄청난 회심",
+                category: "주일 대예배 2부",
+                date: "2026.06.21",
+                scripture: "요한복음 14:23-24",
+                summary: "뽕나무 위로 올라갔던 세리장 삭개오가 예수 그리스도를 직접 영접하고 마음의 눈이 열려 삶의 방향을 완벽하게 바꾸는 참된 회개의 엄청난 힘과 가치를 선포합니다.",
+                thumbnail: "https://img.youtube.com/vi/YzrtHuOjfzA/hqdefault.jpg",
+                videoId: "YzrtHuOjfzA",
+                duration: "23:57"
+            },
+            {
+                title: "강력한 성령의 열매",
+                category: "오후 찬양예배",
+                date: "2026.05.17",
+                scripture: "갈라디아서 5:22-23",
+                summary: "오직 성령의 열매는 사랑과 희락과 화평과 오래 참음과 자비와 양선과 충성과 온유와 절제니 이같은 것을 금지할 법이 없느니라. 주님의 사랑 속에서 자라나는 믿음의 내적 열매들을 가득 맺기를 축원합니다.",
+                thumbnail: "https://img.youtube.com/vi/CeZQzMN5KOg/hqdefault.jpg",
+                videoId: "CeZQzMN5KOg",
+                duration: "24:37"
+            }
+        ];
+
+        // Page Onload initialization
+        window.onload = function() {
+            // Initializing Mobile Navigation actions
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            
+            if (mobileMenuBtn && mobileMenu) {
+                mobileMenuBtn.addEventListener('click', () => {
+                    mobileMenu.classList.toggle('hidden');
+                });
+            }
+        };
+
+        // Load and Play Video by replacing the placeholder image container with YouTube Iframe
+        function loadAndPlayVideo() {
+            const container = document.getElementById('video-player-container');
+            if (!container) return;
+
+            // Inject the actual iframe with autoplay enabled
+            container.innerHTML = `
+                <iframe class="absolute inset-0 w-full h-full border-0" 
+                        src="https://www.youtube.com/embed/${currentVideoId}?autoplay=1&rel=0&enablejsapi=1" 
+                        title="주일대예배 실황 설교 영상" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                        allowfullscreen>
+                </iframe>
+            `;
+            // Remove the outer click trigger once playing
+            container.removeAttribute('onclick');
+        }
+
+        // Select Sermon to play in Main Media slot (Updates image and resets to play trigger)
+        function selectSermon(index) {
+            const currentSermon = sermonsList[index];
+            if (!currentSermon) return;
+
+            currentVideoId = currentSermon.videoId;
+
+            // Reset player container to image placeholder mode with the new thumbnail
+            const container = document.getElementById('video-player-container');
+            if (container) {
+                container.setAttribute('onclick', 'loadAndPlayVideo()');
+                container.innerHTML = `
+                    <img id="sermon-thumbnail" src="https://img.youtube.com/vi/${currentVideoId}/maxresdefault.jpg" onerror="this.onerror=null; this.src='https://img.youtube.com/vi/${currentVideoId}/hqdefault.jpg';" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-80" alt="주일설교 섬네일">
+                    <div class="absolute inset-0 bg-black/30 group-hover:bg-black/50 transition-all flex items-center justify-center">
+                        <div class="relative w-20 h-20 bg-red-600 rounded-full flex items-center justify-center shadow-2xl transition-all duration-300 transform group-hover:scale-110 group-hover:bg-red-700">
+                            <i class="fa-solid fa-play text-white text-3xl ml-1.5 animate-pulse"></i>
+                            <div class="absolute inset-0 rounded-full border-4 border-white/30 animate-ping"></div>
+                        </div>
+                    </div>
+                    <div class="absolute bottom-4 right-4 bg-black/75 backdrop-blur-sm text-white text-xs px-3.5 py-1.5 rounded-full font-bold border border-white/10">
+                        <i class="fa-brands fa-youtube text-red-500 mr-1"></i> 말씀 시청하기 (클릭)
+                    </div>
+                `;
+            }
+
+            // Sync direct youtube link fail-safe URL
+            const directYoutubeLink = document.getElementById('direct-youtube-link');
+            if (directYoutubeLink) {
+                directYoutubeLink.href = `https://youtu.be/${currentVideoId}`;
+            }
+
+            // Update main player detail texts
+            document.getElementById('main-player-category').innerText = currentSermon.category;
+            document.getElementById('main-player-date').innerText = currentSermon.date;
+            document.getElementById('main-player-title').innerText = currentSermon.title;
+            document.getElementById('main-player-scripture').innerHTML = `<i class="fa-solid fa-bible text-church-accent mr-1"></i> ${currentSermon.scripture}`;
+            document.getElementById('main-player-summary').innerText = currentSermon.summary;
+
+            // Highlight chosen item in cards
+            const cards = document.querySelectorAll('.sermon-item-card');
+            cards.forEach(card => {
+                card.classList.remove('active', 'bg-church-900/40', 'border-church-700/50');
+                card.classList.add('bg-stone-800/40', 'border-stone-700/50');
+            });
+
+            const activeCard = cards[index];
+            if (activeCard) {
+                activeCard.classList.add('active', 'bg-church-900/40', 'border-church-700/50');
+                activeCard.classList.remove('bg-stone-800/40', 'border-stone-700/50');
+            }
+        }
+
+        // Toggle Modal helper function (Online Offering)
+        function toggleModal(modalId) {
+            const modal = document.getElementById(modalId);
+            if (!modal) return;
+            if (modal.classList.contains('hidden')) {
+                modal.classList.remove('hidden');
+                document.body.classList.add('overflow-hidden');
+                activeModalId = modalId;
+            } else {
+                modal.classList.add('hidden');
+                document.body.classList.remove('overflow-hidden');
+                activeModalId = null;
+            }
+        }
+
+        // Copy Account code snippet with feedback
+        function copyAccount(elementId, btnElement) {
+            const accountText = document.getElementById(elementId).innerText;
+            
+            // Safe fallback implementation for iframe security environments
+            const tempInput = document.createElement("input");
+            tempInput.value = accountText;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand("copy");
+            document.body.removeChild(tempInput);
+
+            // Give feedback visually
+            const toast = document.getElementById('copy-toast');
+            toast.classList.remove('hidden');
+            
+            const originalBtnHtml = btnElement.innerHTML;
+            btnElement.innerHTML = `<i class="fa-solid fa-check text-green-300"></i> <span class="text-green-300">완료</span>`;
+            btnElement.classList.add('bg-church-800');
+
+            setTimeout(() => {
+                toast.classList.add('hidden');
+                btnElement.innerHTML = originalBtnHtml;
+                btnElement.classList.remove('bg-church-800');
+            }, 3000);
+        }
+
+        // Switch Weekly Bulletin Tabs
+        function switchBulletinTab(tabName) {
+            // Hide all bulletin contents
+            const contents = document.querySelectorAll('.bulletin-content');
+            contents.forEach(el => el.classList.add('hidden'));
+
+            // Remove active style from all tab buttons
+            const buttons = document.querySelectorAll('.bulletin-tab-btn');
+            buttons.forEach(el => {
+                el.classList.remove('active', 'border-b-4', 'border-church-accent', 'text-church-accent');
+                el.classList.add('text-stone-400');
+            });
+
+            // Show selected content
+            document.getElementById(`bulletin-content-${tabName}`).classList.remove('hidden');
+
+            // Apply active styles to clicked tab
+            const activeBtn = document.getElementById(`tab-btn-${tabName}`);
+            activeBtn.classList.add('active', 'border-b-4', 'border-church-accent', 'text-church-accent');
+            activeBtn.classList.remove('text-stone-400');
+        }
+
+        // Select Sermon to play in Main Media slot (Direct iframe switching logic)
+        function selectSermon(index) {
+            const currentSermon = sermonsList[index];
+            if (!currentSermon) return;
+
+            // Direct iframe source update to prevent iframe security and click blocker errors
+            const sermonIframe = document.getElementById('sermon-iframe');
+            if (sermonIframe) {
+                sermonIframe.src = `https://www.youtube.com/embed/${currentSermon.videoId}?rel=0&enablejsapi=1`;
+            }
+
+            // Sync direct youtube link fail-safe URL
+            const directYoutubeLink = document.getElementById('direct-youtube-link');
+            if (directYoutubeLink) {
+                directYoutubeLink.href = `https://youtu.be/${currentSermon.videoId}`;
+            }
+
+            // Update main player detail texts
+            document.getElementById('main-player-category').innerText = currentSermon.category;
+            document.getElementById('main-player-date').innerText = currentSermon.date;
+            document.getElementById('main-player-title').innerText = currentSermon.title;
+            document.getElementById('main-player-scripture').innerHTML = `<i class="fa-solid fa-bible text-church-accent mr-1"></i> ${currentSermon.scripture}`;
+            document.getElementById('main-player-summary').innerText = currentSermon.summary;
+
+            // Highlight chosen item in cards
+            const cards = document.querySelectorAll('.sermon-item-card');
+            cards.forEach(card => {
+                card.classList.remove('active', 'bg-church-900/40', 'border-church-700/50');
+                card.classList.add('bg-stone-800/40', 'border-stone-700/50');
+            });
+
+            const activeCard = cards[index];
+            if (activeCard) {
+                activeCard.classList.add('active', 'bg-church-900/40', 'border-church-700/50');
+                activeCard.classList.remove('bg-stone-800/40', 'border-stone-700/50');
+            }
+        }
+
+        // Filter Sermons List by tab
+        function filterSermons(category) {
+            const cards = document.querySelectorAll('.sermon-item-card');
+            let visibleCount = 0;
+
+            cards.forEach(card => {
+                const cardCat = card.getAttribute('data-category');
+                if (category === 'all' || cardCat === category) {
+                    card.classList.remove('hidden');
+                    visibleCount++;
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+
+            // Update tab button designs
+            const tabs = document.querySelectorAll('.sermon-tab-btn');
+            tabs.forEach(tab => {
+                tab.classList.remove('bg-church-700', 'text-white');
+                tab.classList.add('bg-stone-800', 'text-stone-400');
+            });
+
+            document.getElementById(`tab-sermon-${category}`).classList.add('bg-church-700', 'text-white');
+            document.getElementById(`tab-sermon-${category}`).classList.remove('bg-stone-800', 'text-stone-400');
+            document.getElementById('list-count-badge').innerText = `(${visibleCount})`;
+        }
+
+        // Filter Gallery by category
+        function filterGallery(category) {
+            const cards = document.querySelectorAll('.gallery-card');
+            cards.forEach(card => {
+                const cardCat = card.getAttribute('data-category');
+                if (category === 'all' || cardCat === category) {
+                    card.classList.remove('hidden');
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+
+            // Update button styles
+            const buttons = document.querySelectorAll('.gallery-tab-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-church-700', 'text-white', 'active');
+                btn.classList.add('bg-stone-100', 'text-stone-500');
+            });
+
+            const activeBtn = document.getElementById(`gallery-tab-${category}`);
+            activeBtn.classList.add('bg-church-700', 'text-white', 'active');
+            activeBtn.classList.remove('bg-stone-100', 'text-stone-500');
+        }
+
+        // Open/Close lightboxes in gallery
+        function openLightbox(imgUrl, descText) {
+            const lightbox = document.getElementById('gallery-lightbox');
+            const lightboxImg = document.getElementById('lightbox-img');
+            const lightboxDesc = document.getElementById('lightbox-desc');
+
+            if (lightboxImg && lightboxDesc && lightbox) {
+                lightboxImg.src = imgUrl;
+                lightboxDesc.innerText = descText;
+                lightbox.classList.remove('hidden');
+                document.body.classList.add('overflow-hidden');
+            }
+        }
+
+        function closeLightbox() {
+            const lightbox = document.getElementById('gallery-lightbox');
+            if (lightbox) {
+                lightbox.classList.add('hidden');
+                document.body.classList.remove('overflow-hidden');
+            }
+        }
+
+        // Simulated bulletin pdf download popup alert
+        function downloadMockBulletin() {
+            const notification = document.createElement("div");
+            notification.className = "fixed bottom-5 left-1/2 transform -translate-x-1/2 bg-stone-900 text-white px-6 py-3 rounded-2xl shadow-2xl z-50 text-xs font-bold transition-all duration-500 flex items-center space-x-2";
+            notification.innerHTML = `<i class="fa-solid fa-file-pdf text-red-500 text-base"></i> <span>송탄장로교회 금주 주보 PDF 파일 다운로드를 개시합니다...</span>`;
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.classList.add('opacity-0');
+                setTimeout(() => notification.remove(), 500);
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
